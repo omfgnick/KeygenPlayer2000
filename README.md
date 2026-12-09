@@ -68,6 +68,13 @@ quem compôs, quais grupos lançavam e como funcionavam os trackers.
 
 ## Como rodar
 
+### Baixar o .exe
+
+Baixe o **[KeygenPlayer2000.exe](https://github.com/omfgnick/KeygenPlayer2000/releases/latest)** na
+página de Releases e abra. É um arquivo único: não precisa de instalação nem de Python.
+O Windows SmartScreen pode avisar que o editor é desconhecido, porque o exe não tem assinatura digital.
+Nesse caso, clique em "Mais informações" e depois em "Executar assim mesmo".
+
 ### Pelo código
 
 ```powershell
@@ -149,7 +156,8 @@ The whole app, museum texts included, switches between Portuguese and English wi
 - **Player**: 7-segment LCD, spectrum analyzer, Amiga sound emulation, speed control, subsongs,
   media keys and Windows Snap.
 
-To run from source, use the commands in [Como rodar](#como-rodar). Tracks are downloaded on
+Download **[KeygenPlayer2000.exe](https://github.com/omfgnick/KeygenPlayer2000/releases/latest)** from
+Releases (single file, no install), or run from source with the commands in [Como rodar](#como-rodar). Tracks are downloaded on
 first play and cached in `%LOCALAPPDATA%\KeygenPlayer2000\cache`.
 
 ---
