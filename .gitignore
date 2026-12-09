@@ -1,0 +1,16 @@
+# ambiente e build
+.venv/
+venv/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# editores / sistema
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+.claude/

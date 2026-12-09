@@ -1,0 +1,9 @@
+PySide6-Essentials>=6.7
+sounddevice>=0.4.6
+numpy>=1.26
+pyinstaller>=6.5
+winrt-runtime>=2.0
+winrt-Windows.Media>=2.0
+winrt-Windows.Media.Interop>=3.0
+winrt-Windows.Foundation>=2.0
+winrt-Windows.Storage.Streams>=2.0
